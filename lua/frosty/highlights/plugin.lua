@@ -34,6 +34,12 @@ function M.get()
 			fg = c.comment,
 			fmt = Config.plugin.cmp.reverse and "reverse",
 		},
+		BlinkCmpLabel = hl.cmp.CmpItemAbbr,
+		BlinkCmpLabelMatch = hl.cmp.CmpItemAbbrMatch,
+		BlinkCmpLabelDeprecated = hl.cmp.CmpItemAbbrDeprecated,
+		BlinkCmpLabelDetail = hl.cmp.CmpItemMenu,
+		BlinkCmpLabelDescription = hl.cmp.CmpItemMenu,
+		BlinkCmpSource = hl.cmp.CmpItemMenu,
 		BlinkIndent = { fg = c.indent_hl },
 	}
 
