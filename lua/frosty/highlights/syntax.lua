@@ -241,12 +241,13 @@ function M.get()
 		LspReferenceRead = { bg = c.visual },
 
 		LspCodeLens = {
-			fg = c.keyword,
+			fg = Util.blend(c.keyword, 0.6, c.bg),
 			bg = Util.blend(c.keyword, 0.1, c.bg),
 			fmt = Config.code_style.comments,
 		},
 		LspCodeLensSeparator = { fg = c.comment },
 	}
+	hl.diag.LspInlayHint = hl.diag.LspCodeLens
 	hl.LspDiagnosticsDefaultError = hl.DiagnosticError
 	hl.LspDiagnosticsDefaultHint = hl.DiagnosticHint
 	hl.LspDiagnosticsDefaultInformation = hl.DiagnosticInfo
