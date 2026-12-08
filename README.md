@@ -1,7 +1,9 @@
+# frosty.nvim
+
 ## Original repo
 
 Original theme by metalelf0 and tweaked to my preference
-[black-metal-theme-neovim](https://github.com/metalelf0/black-metal-theme-neovim)
+<https://github.com/metalelf0/black-metal-theme-neovim>
 
 ## Palette
 
