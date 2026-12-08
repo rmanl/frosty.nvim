@@ -62,6 +62,10 @@ existing theme's palette, show the `git status` / `git diff --stat` of
 what will be committed, then commit automatically (no need to ask first).
 Do not push — always confirm with the user before pushing.
 
+Nvim only sees a theme change after it's pushed and then pulled with
+`:lua vim.pack.update()` (confirm with `:w`) in `~/.config/nvim` — see that
+repo's CLAUDE.md for the update/commit steps.
+
 If a single request adds multiple new extras/tools (or multiple new themes),
 make **one commit covering all of them**, not one commit per tool/theme.
 Only split into separate commits when the user asks for unrelated changes
