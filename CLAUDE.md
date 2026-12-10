@@ -26,6 +26,7 @@ Extras:
 - `extra/gtk/<theme>.css`
 - `extra/mako/<theme>.ini`
 - `extra/spotify/<theme>.ini`
+- `extra/tmux/<theme>.conf`
 - `extra/zathura/<theme>.zathurarc`
 
 In either case, use the other themes' existing files in that same location as the template — same keys/structure, colors swapped for the relevant theme's palette (`extra/base16/<theme>.yaml` is the palette to pull from).
