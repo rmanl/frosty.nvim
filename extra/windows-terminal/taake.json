@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Frosty Taake",
+      "background": "#14171d",
+      "foreground": "#a4a7a4",
+      "cursorColor": "#a4a7a4",
+      "selectionBackground": "#22262d",
+      "black": "#14171d",
+      "red": "#6e4c4c",
+      "green": "#5f8787",
+      "yellow": "#a29884",
+      "blue": "#556677",
+      "purple": "#756482",
+      "cyan": "#99bbaa",
+      "white": "#a4a7a4",
+      "brightBlack": "#393b44",
+      "brightRed": "#6e4c4c",
+      "brightGreen": "#5f8787",
+      "brightYellow": "#a29884",
+      "brightBlue": "#556677",
+      "brightPurple": "#756482",
+      "brightCyan": "#99bbaa",
+      "brightWhite": "#f2f1ef"
+    }
+  ]
+}

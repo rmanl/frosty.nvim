@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Frosty Nord",
+      "background": "#090e13",
+      "foreground": "#b0b3b0",
+      "cursorColor": "#b0b3b0",
+      "selectionBackground": "#25282f",
+      "black": "#090e13",
+      "red": "#a97f78",
+      "green": "#86907e",
+      "yellow": "#aaa083",
+      "blue": "#8b9a97",
+      "purple": "#978e96",
+      "cyan": "#87979f",
+      "white": "#b0b3b0",
+      "brightBlack": "#4f5159",
+      "brightRed": "#a97f78",
+      "brightGreen": "#86907e",
+      "brightYellow": "#aaa083",
+      "brightBlue": "#8b9a97",
+      "brightPurple": "#978e96",
+      "brightCyan": "#87979f",
+      "brightWhite": "#d1d3d1"
+    }
+  ]
+}
