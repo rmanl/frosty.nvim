@@ -25,6 +25,7 @@ Extras:
 - `extra/fzf/<theme>.zsh`
 - `extra/gtk/<theme>.css`
 - `extra/mako/<theme>.ini`
+- `extra/quickshell/<theme>.qml`
 - `extra/spotify/<theme>.ini`
 - `extra/tmux/<theme>.conf`
 - `extra/windows-terminal/<theme>.json`
