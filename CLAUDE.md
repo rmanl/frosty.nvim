@@ -27,6 +27,7 @@ Extras:
 - `extra/mako/<theme>.ini`
 - `extra/quickshell/<theme>.qml`
 - `extra/spotify/<theme>.ini`
+- `extra/textual/<theme>.tcss`
 - `extra/tmux/<theme>.conf`
 - `extra/windows-terminal/<theme>.json`
 - `extra/zathura/<theme>.zathurarc`
