@@ -57,6 +57,21 @@
     "rainbow_green_shimmer": "#86907e",
     "rainbow_blue_shimmer": "#87979f",
     "rainbow_indigo_shimmer": "#8b9a97",
-    "rainbow_violet_shimmer": "#978e96"
+    "rainbow_violet_shimmer": "#978e96",
+    "background": "#87979f",
+    "chromeYellow": "#aaa083",
+    "claudeBlue_FOR_SYSTEM_SPINNER": "#8b9a97",
+    "claudeBlueShimmer_FOR_SYSTEM_SPINNER": "#8b9a97",
+    "clawd_body": "#a18a77",
+    "clawd_background": "#090e13",
+    "composerSidebarBackground": "#1f2026",
+    "diffAdded": "#2e3533",
+    "diffAddedDimmed": "#1c2223",
+    "diffAddedWord": "#484f49",
+    "diffRemoved": "#493b3b",
+    "diffRemovedDimmed": "#292527",
+    "diffRemovedWord": "#695250",
+    "effortUltra": "#978e96",
+    "professionalBlue": "#8b9a97"
   }
 }
