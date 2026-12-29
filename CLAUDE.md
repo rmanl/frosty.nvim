@@ -22,7 +22,7 @@ Extras:
 - `extra/claude/<theme>.json`
 - `extra/foot/<theme>.ini`
 - `extra/fuzzel/<theme>.ini`
-- `extra/fzf/<theme>.zsh`
+- `extra/fzf/<theme>.opts`
 - `extra/gtk/<theme>.css`
 - `extra/mako/<theme>.ini`
 - `extra/quickshell/<theme>.qml`
