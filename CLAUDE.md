@@ -30,6 +30,7 @@ Extras:
 - `extra/textual/<theme>.tcss`
 - `extra/tmux/<theme>.conf`
 - `extra/windows-terminal/<theme>.json`
+- `extra/yazi/<theme>.toml`
 - `extra/zathura/<theme>.zathurarc`
 
 In either case, use the other themes' existing files in that same location as the template — same keys/structure, colors swapped for the relevant theme's palette (`extra/base16/<theme>.yaml` is the palette to pull from).
