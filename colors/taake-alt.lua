@@ -1,2 +1,2 @@
-require("frosty").setup({ alt_bg = true })
+require("frosty").setup_variant({ alt_bg = true })
 require("frosty").load("taake")

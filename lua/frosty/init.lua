@@ -2,7 +2,8 @@ local Config = require("frosty.config")
 local M = {
 	---@type frosty.Config
 	__opts = {},
-	__setup_called = false,
+	---@type frosty.Config
+	__user_opts = {},
 }
 
 ---Returns a read-only copy of the config.
@@ -28,14 +29,18 @@ end
 ---Set the config options.
 ---@param opts frosty.Config
 function M.setup(opts)
-	if M.__setup_called then
-		return
-	end
-
+	M.__user_opts = vim.deepcopy(opts or {})
 	---@type frosty.Config
-	M.__opts = vim.tbl_deep_extend("force", Config.default, opts or {})
+	M.__opts = vim.tbl_deep_extend("force", Config.default, M.__user_opts)
 	M.__theme = M.__opts.theme
-	M.__setup_called = true
+end
+
+---Apply per-colorscheme overrides (e.g. `alt_bg`) on top of the options given to `setup()`.
+---@param overrides frosty.Config
+function M.setup_variant(overrides)
+	---@type frosty.Config
+	M.__opts = vim.tbl_deep_extend("force", Config.default, M.__user_opts, overrides or {})
+	M.__theme = M.__opts.theme
 end
 
 return M

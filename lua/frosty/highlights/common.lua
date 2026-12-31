@@ -1,11 +1,10 @@
 local M = {}
 local Util = require("frosty.util")
 
-function M.get()
+---@param c frosty.Theme
+function M.get(c)
 	---@type frosty.Config
 	local Config = require("frosty").options()
-	---@type frosty.Theme
-	local c = require("frosty.palette").get(Config.theme)
 	local hl = {}
 
 	local darkgutter
@@ -40,7 +39,7 @@ function M.get()
 	hl.Directory = { fg = c.func }
 	hl.ErrorMsg = { fg = c.diag_red, fmt = "bold" }
 	hl.EndOfBuffer = { fg = Config.show_eob and c.comment or c.bg }
-	hl.FloatBorder = { fg = c.comment, bg = Config.plain_float and "none" or c.bg }
+	hl.FloatBorder = { fg = c.comment, bg = (Config.transparent or Config.plain_float) and "none" or c.bg }
 	hl.FloatTitle = { fg = c.comment, bg = Config.plain_float and "none" or c.line }
 	hl.Folded = { fg = c.comment, bg = Config.transparent and "none" or c.line }
 	hl.FoldColumn = {

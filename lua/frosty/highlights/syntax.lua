@@ -1,11 +1,10 @@
 local M = {}
 
-function M.get()
+---@param c frosty.Theme
+function M.get(c)
 	---@type frosty.Config
 	local Config = require("frosty").options()
 	local Util = require("frosty.util")
-	---@type frosty.Theme
-	local c = require("frosty.palette").get(Config.theme)
 	local hl = {}
 
 	local syntax = {

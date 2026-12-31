@@ -56,9 +56,9 @@ function M.setup()
 		c[label] = color
 	end
 
-	local COMMON = require("frosty.highlights.common").get()
-	local SYNTAX = require("frosty.highlights.syntax").get()
-	local PLUGIN = require("frosty.highlights.plugin").get()
+	local COMMON = require("frosty.highlights.common").get(vim.deepcopy(c))
+	local SYNTAX = require("frosty.highlights.syntax").get(c)
+	local PLUGIN = require("frosty.highlights.plugin").get(c)
 
 	vim_highlights(COMMON)
 	for _, group in pairs(SYNTAX) do
