@@ -7,13 +7,11 @@ Original theme by metalelf0 and tweaked to my preference
 
 ## Palette
 
-### Nord
+### Frosty
 
-![nord](palette/nord.png)
+The default theme.
 
-### Taake
-
-![taake](palette/taake.png)
+![frosty](palette/frosty.png)
 
 ## Configuration
 
@@ -23,8 +21,9 @@ Default options
 require("frosty").setup({
   -----MAIN OPTIONS-----
   --
-  -- Can be one of: nord | taake
-  theme = "taake",
+  -- Variant to use; defaults to "frosty" when not set.
+  -- Can be one of: frosty
+  theme = "frosty",
   -- Use an alternate, lighter bg
   alt_bg = false,
   -- If true, docstrings will be highlighted like strings, otherwise they will be
@@ -33,7 +32,7 @@ require("frosty").setup({
   -- If true, highlights the {sign,fold} column the same as cursorline
   cursorline_gutter = true,
   -- If true, highlights the gutter darker than the bg
-  dark_gutter = true,
+  dark_gutter = false,
   -- if true favor treesitter highlights over semantic highlights
   favor_treesitter_hl = false,
   -- Don't set background of floating windows. Recommended for when using floating
@@ -43,6 +42,9 @@ require("frosty").setup({
   show_eob = true,
   -- If true, enable the vim terminal colors
   term_colors = true,
+  -- If true and transparent, sets the terminal default bg to the theme bg while
+  -- nvim runs (OSC 11), so terminal transparency still applies
+  terminal_bg = true,
   -- Don't set background
   transparent = true,
   -- If false, disables all underline and undercurl styling

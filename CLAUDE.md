@@ -41,7 +41,7 @@ Finally, regenerate the palette images:
 nix shell nixpkgs#librsvg nixpkgs#python3 --command python3 palette/gen_palette.py
 ```
 
-This reads every `extra/base16/*.yaml` and writes one `palette/<theme>.png` per theme. Each image is embedded in `README.md` under `## Palette` as its own `### <Theme>` block (nord first, the rest alphabetically); a new theme needs its block added there. Regenerate any time an `extra/base16/*.yaml` file is added or edited, and commit the updated PNG alongside the rest of the theme's files.
+This reads every `extra/base16/*.yaml` and writes one `palette/<theme>.png` per theme. Each image is embedded in `README.md` as its own `### <Theme>` block: frosty under `## Palette`, the other themes alphabetically under `## Variants`; a new theme needs its block added there. Regenerate any time an `extra/base16/*.yaml` file is added or edited, and commit the updated PNG alongside the rest of the theme's files.
 
 ## Committing changes
 
@@ -59,7 +59,7 @@ Commit message conventions:
   - For small, targeted tweaks, add a body listing the changed keys, e.g.:
 
     ```text
-    fix: update colors for nord
+    fix: update colors for frosty
 
     - bg: #2e3440 -> #242933
     - accent: #88c0d0 -> #8fbcbb

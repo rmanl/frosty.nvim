@@ -42,4 +42,25 @@ function M.setup()
 	vim.g.terminal_color_15 = colors.white
 end
 
+---Sets the terminal's default bg to the theme bg while nvim runs, if `transparent` and `terminal_bg` are set.
+function M.set_bg()
+	---@type frosty.Config
+	local Config = require("frosty").options()
+	local group = vim.api.nvim_create_augroup("frosty_terminal_bg", { clear = true })
+	if not (Config.transparent and Config.terminal_bg) then
+		return
+	end
+	local palette = require("frosty.palette").get(Config.theme)
+	local bg = Config.alt_bg and palette.alt_bg or palette.bg
+	local function set()
+		vim.api.nvim_ui_send("\27]11;" .. bg .. "\7")
+	end
+	local function reset()
+		vim.api.nvim_ui_send("\27]111\7")
+	end
+	set()
+	vim.api.nvim_create_autocmd("VimResume", { group = group, callback = set })
+	vim.api.nvim_create_autocmd({ "VimSuspend", "VimLeavePre" }, { group = group, callback = reset })
+end
+
 return M

@@ -37,8 +37,7 @@ local M = {}
 
 ---@enum Themes
 M.themes = {
-	nord = "nord",
-	taake = "taake",
+	frosty = "frosty",
 }
 
 for key, theme in pairs(M.themes) do

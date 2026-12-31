@@ -4,7 +4,7 @@ import QtQuick
 import Quickshell
 
 Singleton {
-    readonly property string name: "Nord"
+    readonly property string name: "Frosty"
     readonly property color base00: "#090e13"
     readonly property color base01: "#1f2026"
     readonly property color base02: "#25282f"

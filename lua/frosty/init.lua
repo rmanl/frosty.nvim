@@ -24,6 +24,7 @@ function M.load(theme)
 	vim.g.colors_name = M.__opts.theme
 	require("frosty.highlights").setup()
 	require("frosty.terminal").setup()
+	require("frosty.terminal").set_bg()
 end
 
 ---Set the config options.

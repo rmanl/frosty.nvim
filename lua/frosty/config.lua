@@ -15,18 +15,20 @@ local M = {}
 ---@field show_eob? boolean If true, highlights end-of-buffer tildes like comments
 ---@field theme? string Preferred theme
 ---@field term_colors? boolean If true, enables terminal colors
+---@field terminal_bg? boolean If true and transparent, sets the terminal default bg to the theme bg while nvim runs
 ---@field transparent? boolean If true, does not set background colors
 ---@field underline? boolean If false, disables all underline and undercurl styling
 M.default = {
 	alt_bg = false,
 	colored_docstrings = true,
 	cursorline_gutter = true,
-	dark_gutter = true,
+	dark_gutter = false,
 	favor_treesitter_hl = false,
 	plain_float = false,
 	show_eob = true,
 	term_colors = true,
-	theme = "taake",
+	terminal_bg = true,
+	theme = "frosty",
 	transparent = true,
 	underline = true,
 
