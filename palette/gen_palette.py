@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerates palette/palette.png from the base16 yaml files in extra/base16/.
+"""Regenerates palette/<theme>.png for every base16 yaml file in extra/base16/.
 
 Usage:
     python3 palette/gen_palette.py
@@ -13,7 +13,7 @@ import tempfile
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE16_DIR = os.path.join(REPO_ROOT, "extra", "base16")
-OUT_PNG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "palette.png")
+OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 SLOT_ORDER = [
     "base00", "base01", "base02", "base03",
@@ -24,10 +24,10 @@ SLOT_ORDER = [
 ]
 
 SLOT_ROLE = {
-    "base00": "bg", "base01": "bg1", "base02": "sel", "base03": "cmnt",
-    "base04": "fg1", "base05": "fg", "base06": "fg2", "base07": "bg2",
-    "base08": "var", "base09": "int", "base0A": "cls", "base0B": "str",
-    "base0C": "sup", "base0D": "fn", "base0E": "kw", "base0F": "dep",
+    "base00": "bg", "base01": "bg1", "base02": "sel", "base03": "comment",
+    "base04": "fg-dim", "base05": "fg", "base06": "fg-bright", "base07": "white",
+    "base08": "red", "base09": "orange", "base0A": "yellow", "base0B": "green",
+    "base0C": "cyan", "base0D": "blue", "base0E": "purple", "base0F": "extra",
     "diffRed": "diff-", "diffGreen": "diff+",
 }
 
@@ -37,7 +37,7 @@ LABEL_H = 36
 ROW_TITLE_H = 40
 PADDING = 24
 GAP = 6
-SWATCHES_PER_ROW = 9
+SWATCHES_PER_ROW = 6
 
 
 def parse_yaml(path):
@@ -74,8 +74,8 @@ def load_themes():
         if not fname.endswith(".yaml"):
             continue
         data = parse_yaml(os.path.join(BASE16_DIR, fname))
-        name = data.get("scheme", fname[:-5])
-        themes.append((name, data))
+        slug = fname[:-5]
+        themes.append((slug, data.get("scheme", slug), data))
     return themes
 
 
@@ -131,22 +131,23 @@ def build_svg(themes):
 
 
 def main():
-    themes = load_themes()
-    svg = build_svg(themes)
+    for slug, name, data in load_themes():
+        svg = build_svg([(name, data)])
+        out_png = os.path.join(OUT_DIR, f"{slug}.png")
 
-    with tempfile.NamedTemporaryFile(mode="w", suffix=".svg", delete=False) as f:
-        f.write(svg)
-        svg_path = f.name
+        with tempfile.NamedTemporaryFile(mode="w", suffix=".svg", delete=False) as f:
+            f.write(svg)
+            svg_path = f.name
 
-    try:
-        subprocess.run(
-            ["rsvg-convert", "-o", OUT_PNG, svg_path, "--background-color=#0d0d0f", "-z", "2"],
-            check=True,
-        )
-    finally:
-        os.remove(svg_path)
+        try:
+            subprocess.run(
+                ["rsvg-convert", "-o", out_png, svg_path, "--background-color=#0d0d0f", "-z", "2"],
+                check=True,
+            )
+        finally:
+            os.remove(svg_path)
 
-    print(f"wrote {OUT_PNG} ({', '.join(name for name, _ in themes)})")
+        print(f"wrote {out_png} ({name})")
 
 
 if __name__ == "__main__":

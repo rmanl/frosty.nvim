@@ -35,13 +35,13 @@ Extras:
 
 In either case, use the other themes' existing files in that same location as the template — same keys/structure, colors swapped for the relevant theme's palette (`extra/base16/<theme>.yaml` is the palette to pull from).
 
-Finally, regenerate the palette image:
+Finally, regenerate the palette images:
 
 ```sh
-nix shell nixpkgs#librsvg --command python3 palette/gen_palette.py
+nix shell nixpkgs#librsvg nixpkgs#python3 --command python3 palette/gen_palette.py
 ```
 
-This reads every `extra/base16/*.yaml` and rewrites `palette/palette.png`, which is embedded in `README.md` under `## Palette`. Regenerate it any time an `extra/base16/*.yaml` file is added or edited, and commit the updated PNG alongside the rest of the theme's files.
+This reads every `extra/base16/*.yaml` and writes one `palette/<theme>.png` per theme. Each image is embedded in `README.md` under `## Palette` as its own `### <Theme>` block (nord first, the rest alphabetically); a new theme needs its block added there. Regenerate any time an `extra/base16/*.yaml` file is added or edited, and commit the updated PNG alongside the rest of the theme's files.
 
 ## Committing changes
 

@@ -7,7 +7,13 @@ Original theme by metalelf0 and tweaked to my preference
 
 ## Palette
 
-![base16 palette](palette/palette.png)
+### Nord
+
+![nord](palette/nord.png)
+
+### Taake
+
+![taake](palette/taake.png)
 
 ## Configuration
 
