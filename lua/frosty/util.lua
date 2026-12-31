@@ -33,6 +33,28 @@ function M.blend(a, coeff, b)
 	return string.format("#%02X%02X%02X", blendChannel(1), blendChannel(2), blendChannel(3))
 end
 
+function M.lightness(color)
+	local function linear(ch)
+		ch = ch / 255
+		return ch <= 0.04045 and ch / 12.92 or ((ch + 0.055) / 1.055) ^ 2.4
+	end
+	local rgb = hexToRgb(color)
+	local y = 0.2126 * linear(rgb[1]) + 0.7152 * linear(rgb[2]) + 0.0722 * linear(rgb[3])
+	return y > 0.008856 and 116 * y ^ (1 / 3) - 16 or 903.3 * y
+end
+
+function M.separate(color, background, reference, mix, amount)
+	local direction = M.lightness(color) >= M.lightness(reference) and 1 or -1
+	local current = color
+	for step = 0, 50 do
+		if (M.lightness(current) - M.lightness(background)) * direction >= amount then
+			return current
+		end
+		current = M.blend(color, 1 - (step + 1) * 0.02, mix)
+	end
+	return current
+end
+
 ---Generates a template from a string containing variables of the form $VAR, and a table
 ---of corresponding replacement variables.
 ---

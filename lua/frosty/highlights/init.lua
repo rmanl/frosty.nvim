@@ -2,6 +2,18 @@ local M = {}
 
 ---@alias Highlight {fg:string, bg:string, sp:string, fmt:string}
 
+---@param fmt string?
+---@return string
+local function process_fmt(fmt)
+	if not fmt or require("frosty").options().underline ~= false then
+		return fmt or "none"
+	end
+	local parts = vim.tbl_filter(function(part)
+		return part ~= "underline" and part ~= "undercurl"
+	end, vim.split(fmt, "[,%s]+", { trimempty = true }))
+	return #parts > 0 and table.concat(parts, ",") or "none"
+end
+
 ---@param highlights table<string,Highlight>
 local function vim_highlights(highlights)
 	for group, hi in pairs(highlights) do
@@ -12,7 +24,7 @@ local function vim_highlights(highlights)
 				hi.fg or "none",
 				hi.bg or "none",
 				hi.sp or "none",
-				hi.fmt or "none"
+				process_fmt(hi.fmt)
 			)
 		)
 	end
@@ -40,6 +52,9 @@ local function overwrite(prefix, color, palette)
 			end)
 			return ""
 		end
+	end
+	if prefix == "gui" then
+		color = process_fmt(color)
 	end
 	return prefix .. "=" .. color
 end

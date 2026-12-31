@@ -16,6 +16,7 @@ local M = {}
 ---@field theme? string Preferred theme
 ---@field term_colors? boolean If true, enables terminal colors
 ---@field transparent? boolean If true, does not set background colors
+---@field underline? boolean If false, disables all underline and undercurl styling
 M.default = {
 	alt_bg = false,
 	colored_docstrings = true,
@@ -27,6 +28,7 @@ M.default = {
 	term_colors = true,
 	theme = "taake",
 	transparent = true,
+	underline = true,
 
 	code_style = {
 		comments = "italic",

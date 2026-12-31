@@ -39,6 +39,8 @@ require("frosty").setup({
   term_colors = true,
   -- Don't set background
   transparent = false,
+  -- If false, disables all underline and undercurl styling
+  underline = true,
 
   -----DIAGNOSTICS and CODE STYLE-----
   --

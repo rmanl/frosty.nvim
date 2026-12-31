@@ -9,6 +9,8 @@ function M.get(c)
 
 	local darkgutter
 	if Config.alt_bg then
+		local sep = math.abs(Util.lightness(c.visual) - Util.lightness(c.bg))
+		c.visual = Util.separate(c.visual, c.alt_bg, c.bg, c.fg, sep)
 		c.bg = c.alt_bg
 		c.line = c.alt_bg
 		darkgutter = Util.blend(c.bg, 0.85, "#000000")
@@ -94,6 +96,9 @@ function M.get(c)
 	hl.Whitespace = { fg = c.comment }
 	hl.WildMenu = { fg = c.diag_blue, bg = Util.blend(c.diag_blue, 0.1, c.bg) }
 	hl.WinSeparator = { fg = c.comment }
+	local code_bg = Util.blend("#ffffff", 0.04, c.bg)
+	hl.RenderMarkdownCode = { bg = code_bg }
+	hl.RenderMarkdownCodeInline = { bg = code_bg }
 	return hl
 end
 
