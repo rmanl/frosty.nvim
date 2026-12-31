@@ -18,7 +18,7 @@ require("frosty").setup({
   -----MAIN OPTIONS-----
   --
   -- Can be one of: nord | taake
-  theme = "nord",
+  theme = "taake",
   -- Use an alternate, lighter bg
   alt_bg = false,
   -- If true, docstrings will be highlighted like strings, otherwise they will be
@@ -27,7 +27,7 @@ require("frosty").setup({
   -- If true, highlights the {sign,fold} column the same as cursorline
   cursorline_gutter = true,
   -- If true, highlights the gutter darker than the bg
-  dark_gutter = false,
+  dark_gutter = true,
   -- if true favor treesitter highlights over semantic highlights
   favor_treesitter_hl = false,
   -- Don't set background of floating windows. Recommended for when using floating
@@ -38,7 +38,7 @@ require("frosty").setup({
   -- If true, enable the vim terminal colors
   term_colors = true,
   -- Don't set background
-  transparent = false,
+  transparent = true,
   -- If false, disables all underline and undercurl styling
   underline = true,
 
