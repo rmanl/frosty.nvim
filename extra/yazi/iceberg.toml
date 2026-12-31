@@ -1,0 +1,109 @@
+# Iceberg
+
+[mgr]
+cwd = { fg = "#78a0aa" }
+
+find_keyword  = { fg = "#c38f6b", bold = true, italic = true, underline = true }
+find_position = { fg = "#8b81ae", bg = "reset", bold = true, italic = true }
+
+symlink_target = { italic = true }
+
+marker_copied   = { fg = "#9ca573", bg = "#9ca573" }
+marker_cut      = { fg = "#c36a6b", bg = "#c36a6b" }
+marker_marked   = { fg = "#78a0aa", bg = "#78a0aa" }
+marker_selected = { fg = "#c38f6b", bg = "#c38f6b" }
+
+count_copied   = { fg = "#161821", bg = "#9ca573" }
+count_cut      = { fg = "#161821", bg = "#c36a6b" }
+count_selected = { fg = "#161821", bg = "#c38f6b" }
+
+border_style = { fg = "#6b7089" }
+
+[tabs]
+active   = { fg = "#161821", bg = "#78a0aa", bold = true }
+inactive = { fg = "#78a0aa", bg = "#1e2132" }
+
+[mode]
+normal_main = { fg = "#161821", bg = "#78a0aa", bold = true }
+normal_alt  = { fg = "#78a0aa", bg = "#1e2132" }
+select_main = { fg = "#161821", bg = "#78a0aa", bold = true }
+select_alt  = { fg = "#78a0aa", bg = "#1e2132" }
+unset_main  = { fg = "#161821", bg = "#c36a6b", bold = true }
+unset_alt   = { fg = "#c36a6b", bg = "#1e2132" }
+
+[indicator]
+parent  = { reversed = true }
+current = { reversed = true }
+preview = { underline = true }
+
+[status]
+perm_sep   = { fg = "#6b7089" }
+perm_type  = { fg = "#748cad" }
+perm_read  = { fg = "#c38f6b" }
+perm_write = { fg = "#c36a6b" }
+perm_exec  = { fg = "#9ca573" }
+
+progress_label  = { fg = "#d2d4de", bold = true }
+progress_normal = { fg = "#78a0aa", bg = "#272c42" }
+progress_error  = { fg = "#c36a6b", bg = "#272c42" }
+
+[which]
+border          = { fg = "#748cad" }
+mask            = { bg = "#1e2132" }
+cand            = { fg = "#78a0aa" }
+rest            = { fg = "#6b7089" }
+desc            = { fg = "#8b81ae" }
+separator_style = { fg = "#272c42" }
+
+[confirm]
+border  = { fg = "#748cad" }
+title   = { fg = "#748cad" }
+btn_yes = { reversed = true }
+
+[spot]
+border   = { fg = "#748cad" }
+title    = { fg = "#748cad" }
+tbl_col  = { fg = "#748cad" }
+tbl_cell = { fg = "#c38f6b", reversed = true }
+
+[notify]
+title_info  = { fg = "#9ca573" }
+title_warn  = { fg = "#c38f6b" }
+title_error = { fg = "#c36a6b" }
+
+[pick]
+border   = { fg = "#748cad" }
+active   = { fg = "#8b81ae", bold = true }
+inactive = { fg = "#c6c8d1" }
+
+[input]
+border   = { fg = "#748cad" }
+title    = { fg = "#c6c8d1" }
+value    = { fg = "#d2d4de" }
+selected = { reversed = true }
+
+[cmp]
+border   = { fg = "#748cad" }
+active   = { reversed = true }
+
+[tasks]
+border  = { fg = "#748cad" }
+title   = { fg = "#d2d4de" }
+hovered = { fg = "#8b81ae", underline = true }
+
+[help]
+border  = { fg = "#748cad" }
+chord   = { fg = "#78a0aa" }
+action  = { fg = "#8b81ae" }
+hovered = { reversed = true, bold = true }
+
+[filetype]
+rules = [
+	{ mime = "image/*", fg = "#78a0aa" },
+	{ mime = "{audio,video}/*", fg = "#c38f6b" },
+	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#8b81ae" },
+	{ mime = "application/{pdf,doc,rtf,odt,docx,xlsx,pptx}", fg = "#9ca573" },
+	{ url = "*", is = "link", fg = "#8b81ae" },
+	{ url = "*", fg = "#c6c8d1" },
+	{ url = "*/", fg = "#748cad", bold = true },
+]

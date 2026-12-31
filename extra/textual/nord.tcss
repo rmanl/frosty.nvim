@@ -1,0 +1,19 @@
+/* Nord */
+$base00: #191d24;
+$base01: #222731;
+$base02: #2e3440;
+$base03: #616e88;
+$base04: #7b88a1;
+$base05: #b8bfcc;
+$base06: #cdd2dc;
+$base07: #d8dee9;
+$base08: #bf616a;
+$base09: #d08770;
+$base0A: #ebcb8b;
+$base0B: #a3be8c;
+$base0C: #88c0d0;
+$base0D: #81a1c1;
+$base0E: #b48ead;
+$base0F: #5e81ac;
+$diffRed: #824248;
+$diffGreen: #6f815f;

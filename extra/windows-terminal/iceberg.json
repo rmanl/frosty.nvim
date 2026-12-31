@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Frosty Iceberg",
+      "background": "#161821",
+      "foreground": "#c6c8d1",
+      "cursorColor": "#c6c8d1",
+      "selectionBackground": "#272c42",
+      "black": "#161821",
+      "red": "#c36a6b",
+      "green": "#9ca573",
+      "yellow": "#c38f6b",
+      "blue": "#748cad",
+      "purple": "#8b81ae",
+      "cyan": "#78a0aa",
+      "white": "#c6c8d1",
+      "brightBlack": "#6b7089",
+      "brightRed": "#c36a6b",
+      "brightGreen": "#9ca573",
+      "brightYellow": "#c38f6b",
+      "brightBlue": "#748cad",
+      "brightPurple": "#8b81ae",
+      "brightCyan": "#78a0aa",
+      "brightWhite": "#eff0f4"
+    }
+  ]
+}

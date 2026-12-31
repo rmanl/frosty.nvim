@@ -13,6 +13,22 @@ The default theme.
 
 ![frosty](palette/frosty.png)
 
+## Variants
+
+Set with the `theme` option.
+
+### Iceberg
+
+![iceberg](palette/iceberg.png)
+
+### Nord
+
+![nord](palette/nord.png)
+
+### Rose Pine
+
+![rosepine](palette/rosepine.png)
+
 ## Configuration
 
 Default options
@@ -22,7 +38,7 @@ require("frosty").setup({
   -----MAIN OPTIONS-----
   --
   -- Variant to use; defaults to "frosty" when not set.
-  -- Can be one of: frosty
+  -- Can be one of: frosty | iceberg | nord | rosepine
   theme = "frosty",
   -- Use an alternate, lighter bg
   alt_bg = false,

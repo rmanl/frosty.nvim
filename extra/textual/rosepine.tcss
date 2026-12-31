@@ -1,0 +1,19 @@
+/* Rose Pine */
+$base00: #16161c;
+$base01: #1e1c29;
+$base02: #2c2d39;
+$base03: #676580;
+$base04: #8c8a98;
+$base05: #c7c6e2;
+$base06: #dcdce2;
+$base07: #e1e1e4;
+$base08: #c15d7c;
+$base09: #c19b9c;
+$base0A: #ca9f66;
+$base0B: #7c9291;
+$base0C: #5b899a;
+$base0D: #82aab4;
+$base0E: #a28ac0;
+$base0F: #b9a1c2;
+$diffRed: #82435b;
+$diffGreen: #576468;

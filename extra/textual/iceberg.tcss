@@ -1,0 +1,19 @@
+/* Iceberg */
+$base00: #161821;
+$base01: #1e2132;
+$base02: #272c42;
+$base03: #6b7089;
+$base04: #818596;
+$base05: #c6c8d1;
+$base06: #d2d4de;
+$base07: #eff0f4;
+$base08: #c36a6b;
+$base09: #c37c6b;
+$base0A: #c38f6b;
+$base0B: #9ca573;
+$base0C: #78a0aa;
+$base0D: #748cad;
+$base0E: #8b81ae;
+$base0F: #9a9ca5;
+$diffRed: #864d51;
+$diffGreen: #6d7356;
